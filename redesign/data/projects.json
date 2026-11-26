@@ -1,0 +1,775 @@
+[
+  {
+    "id": "aadhnaya",
+    "slug": "aadhnaya",
+    "title": "Aadhnaya",
+    "domain": "graphic-design",
+    "category": "branding",
+    "description": "A ribbon of colour crosses a gilded A. The fabric, serif lettering and deep blue ground carry the fashion identity through a single mark.",
+    "cover": {
+      "src": "/art/aadhnaya-03.webp",
+      "alt": "Aadhnaya gold initial crossed by a ribbon of multicoloured fabric",
+      "width": 1800,
+      "height": 1440,
+      "preview": "/art/aadhnaya-03-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/aadhnaya-03.webp",
+        "alt": "Aadhnaya gold initial crossed by a ribbon of multicoloured fabric",
+        "width": 1800,
+        "height": 1440,
+        "preview": "/art/aadhnaya-03-preview.webp"
+      }
+    ],
+    "role": "Graphic design",
+    "stack": [],
+    "sections": [
+      {
+        "title": "The mark",
+        "body": "The fabric forms the crossbar of the initial. Below it, the full name sits above the line “Wear Your Confidence.”"
+      }
+    ],
+    "links": [],
+    "featured": true,
+    "status": "published",
+    "order": 1
+  },
+  {
+    "id": "salvehrms",
+    "slug": "salvehrms",
+    "title": "SalveHRMS",
+    "domain": "product-design",
+    "category": "interfaces",
+    "description": "An enterprise HR portal traced from desktop wireframes to screens for employee records, payroll, leave and support.",
+    "cover": {
+      "src": "/art/salvehrms-06.webp",
+      "alt": "SalveHRMS interface board with dashboard, employee data, payroll, leave and support screens",
+      "width": 2136,
+      "height": 1853,
+      "preview": "/art/salvehrms-06-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/salvehrms-06.webp",
+        "alt": "SalveHRMS interface board with dashboard, employee data, payroll, leave and support screens",
+        "width": 2136,
+        "height": 1853,
+        "preview": "/art/salvehrms-06-preview.webp"
+      },
+      {
+        "src": "/art/salvehrms-08.webp",
+        "alt": "SalveHRMS desktop wireframes for authentication, payroll, leave, legal framework and support",
+        "width": 3840,
+        "height": 4320,
+        "preview": "/art/salvehrms-08-preview.webp"
+      },
+      {
+        "src": "/art/salvehrms-07.webp",
+        "alt": "SalveHRMS desktop screen presentation, including employee records and payroll",
+        "width": 1293,
+        "height": 7383,
+        "preview": "/art/salvehrms-07-preview.webp"
+      }
+    ],
+    "role": "Interface design",
+    "stack": [],
+    "sections": [
+      {
+        "title": "Information architecture",
+        "body": "The dashboard sits alongside five areas of work: employee data, payroll processing, leave management, legal framework and user support."
+      },
+      {
+        "title": "From wireframe to interface",
+        "body": "The wireframes establish a persistent menu, tabular data and form layouts. The interface boards show how these patterns carry into dashboard charts, employee lists and leave approvals."
+      }
+    ],
+    "links": [],
+    "featured": true,
+    "status": "published",
+    "order": 2
+  },
+  {
+    "id": "simpery-launch",
+    "slug": "simpery-launch",
+    "title": "Simpery launch campaign",
+    "domain": "graphic-design",
+    "category": "digital-creatives",
+    "description": "A delivery-service launch told across street billboards, Tamil and English posters, and mobile-first social artwork.",
+    "cover": {
+      "src": "/art/simpery-launch-12.webp",
+      "alt": "Simpery Tamil campaign artwork on a street-level billboard in Madurai",
+      "width": 1800,
+      "height": 1221,
+      "preview": "/art/simpery-launch-12-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/simpery-launch-12.webp",
+        "alt": "Simpery Tamil campaign artwork on a street-level billboard in Madurai",
+        "width": 1800,
+        "height": 1221,
+        "preview": "/art/simpery-launch-12-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-03.webp",
+        "alt": "Simpery launch artwork on a building-mounted billboard",
+        "width": 1800,
+        "height": 1350,
+        "preview": "/art/simpery-launch-03-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-01.webp",
+        "alt": "Simpery app-launch announcement above a yellow delivery vehicle",
+        "width": 505,
+        "height": 608,
+        "preview": "/art/simpery-launch-01.webp"
+      },
+      {
+        "src": "/art/simpery-launch-02.webp",
+        "alt": "Simpery doorstep-delivery story with rider photography",
+        "width": 1080,
+        "height": 1920,
+        "preview": "/art/simpery-launch-02-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-04.webp",
+        "alt": "Simpery app-launch countdown with a delivery rider",
+        "width": 1555,
+        "height": 2200,
+        "preview": "/art/simpery-launch-04-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-05.webp",
+        "alt": "Simpery delivery partner recruitment poster with a parcel illustration",
+        "width": 1080,
+        "height": 1080,
+        "preview": "/art/simpery-launch-05-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-07.webp",
+        "alt": "Simpery Tamil launch poster with a temple illustration",
+        "width": 736,
+        "height": 1104,
+        "preview": "/art/simpery-launch-07-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-09.webp",
+        "alt": "Simpery bilingual app-launch announcement beside a delivery vehicle",
+        "width": 1800,
+        "height": 1272,
+        "preview": "/art/simpery-launch-09-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-10.webp",
+        "alt": "Simpery mobile app launch creative with yellow-and-white interface screens",
+        "width": 1080,
+        "height": 1920,
+        "preview": "/art/simpery-launch-10-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-11.webp",
+        "alt": "Simpery delivery-booking poster with a scooter illustration",
+        "width": 1571,
+        "height": 2000,
+        "preview": "/art/simpery-launch-11-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-13.webp",
+        "alt": "Simpery Madurai delivery-service announcement",
+        "width": 720,
+        "height": 1280,
+        "preview": "/art/simpery-launch-13-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-14.webp",
+        "alt": "Simpery Startup Thiruvizha event story",
+        "width": 720,
+        "height": 1280,
+        "preview": "/art/simpery-launch-14-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-15.webp",
+        "alt": "Simpery meet-the-team story with a group portrait",
+        "width": 720,
+        "height": 1280,
+        "preview": "/art/simpery-launch-15-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-16.webp",
+        "alt": "Simpery order-delivery story with a service list",
+        "width": 720,
+        "height": 1280,
+        "preview": "/art/simpery-launch-16-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-17.webp",
+        "alt": "Simpery launching-soon announcement with a mobile phone",
+        "width": 720,
+        "height": 1280,
+        "preview": "/art/simpery-launch-17-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-18.webp",
+        "alt": "Simpery newspaper-style launch announcement",
+        "width": 793,
+        "height": 1061,
+        "preview": "/art/simpery-launch-18-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-19.webp",
+        "alt": "Simpery launch announcement with yellow lettering and delivery illustrations",
+        "width": 793,
+        "height": 1122,
+        "preview": "/art/simpery-launch-19-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-20.webp",
+        "alt": "Simpery mobile app announcement with a phone frame and cityscape",
+        "width": 720,
+        "height": 1280,
+        "preview": "/art/simpery-launch-20-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-21.webp",
+        "alt": "Simpery business-owner invitation with circular photographs",
+        "width": 1080,
+        "height": 1080,
+        "preview": "/art/simpery-launch-21-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-22.webp",
+        "alt": "Simpery bilingual free-trial announcement with an autorickshaw photograph",
+        "width": 1080,
+        "height": 1080,
+        "preview": "/art/simpery-launch-22-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-23.webp",
+        "alt": "Simpery app-launch poster with battery and delivery-service details",
+        "width": 793,
+        "height": 1122,
+        "preview": "/art/simpery-launch-23-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-24.webp",
+        "alt": "Simpery Arrives app announcement with phone and store badges",
+        "width": 1080,
+        "height": 1080,
+        "preview": "/art/simpery-launch-24-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-25.webp",
+        "alt": "Simpery delivery app poster with a yellow vehicle and photography",
+        "width": 904,
+        "height": 1280,
+        "preview": "/art/simpery-launch-25-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-26.webp",
+        "alt": "Simpery temple-themed Tamil app-launch artwork",
+        "width": 736,
+        "height": 1104,
+        "preview": "/art/simpery-launch-26-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-27.webp",
+        "alt": "Simpery landscape launch creative with a rider at right",
+        "width": 1122,
+        "height": 793,
+        "preview": "/art/simpery-launch-27-preview.webp"
+      },
+      {
+        "src": "/art/simpery-launch-30.webp",
+        "alt": "Simpery launch countdown poster in black and yellow",
+        "width": 1555,
+        "height": 2200,
+        "preview": "/art/simpery-launch-30-preview.webp"
+      }
+    ],
+    "role": "Graphic design",
+    "stack": [],
+    "sections": [
+      {
+        "title": "Across formats",
+        "body": "The same delivery vehicles, yellow palette and launch message appear in street displays and portrait social posts. The Tamil-language compositions pair local landmarks with the app announcement."
+      },
+      {
+        "title": "Campaign variations",
+        "body": "The collection moves from countdowns and launch announcements to driver recruitment, delivery offers and invitations to business owners."
+      }
+    ],
+    "links": [],
+    "featured": true,
+    "status": "published",
+    "order": 3
+  },
+  {
+    "id": "mona-photography",
+    "slug": "mona-photography",
+    "title": "Mona Photography",
+    "domain": "graphic-design",
+    "category": "branding",
+    "description": "A camera body, shutter and lens share the contours of a compact black wordmark.",
+    "cover": {
+      "src": "/art/mona-photography-21.webp",
+      "alt": "Mona Photography black wordmark built around a camera silhouette",
+      "width": 1800,
+      "height": 1151,
+      "preview": "/art/mona-photography-21-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/mona-photography-21.webp",
+        "alt": "Mona Photography black wordmark built around a camera silhouette",
+        "width": 1800,
+        "height": 1151,
+        "preview": "/art/mona-photography-21-preview.webp"
+      }
+    ],
+    "role": "Graphic design",
+    "stack": [],
+    "sections": [
+      {
+        "title": "Letterform study",
+        "body": "The camera lens takes the place of the O. A shoulder and shutter button complete the silhouette above the name."
+      }
+    ],
+    "links": [],
+    "featured": false,
+    "status": "published",
+    "order": 4
+  },
+  {
+    "id": "simpery-product",
+    "slug": "simpery-product",
+    "title": "Simpery delivery experience",
+    "domain": "product-design",
+    "category": "interfaces",
+    "description": "Desktop and mobile studies for a delivery platform, from its public-facing website to browsing, checkout and order confirmation.",
+    "cover": {
+      "src": "/art/simpery-product-05.webp",
+      "alt": "Simpery website interface boards with delivery signup, brand information and contact screens",
+      "width": 3024,
+      "height": 3939,
+      "preview": "/art/simpery-product-05-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/simpery-product-05.webp",
+        "alt": "Simpery website interface boards with delivery signup, brand information and contact screens",
+        "width": 3024,
+        "height": 3939,
+        "preview": "/art/simpery-product-05-preview.webp"
+      },
+      {
+        "src": "/art/simpery-product-02.webp",
+        "alt": "Simpery desktop wireframes for registration, browsing, cart and order confirmation",
+        "width": 3064,
+        "height": 5234,
+        "preview": "/art/simpery-product-02-preview.webp"
+      },
+      {
+        "src": "/art/simpery-product-03.webp",
+        "alt": "Simpery mobile wireframes for authentication, product details and category browsing",
+        "width": 720,
+        "height": 1600,
+        "preview": "/art/simpery-product-03-preview.webp"
+      },
+      {
+        "src": "/art/simpery-product-04.webp",
+        "alt": "Simpery mobile ordering wireframes from sign-in through checkout and confirmation",
+        "width": 1080,
+        "height": 2400,
+        "preview": "/art/simpery-product-04-preview.webp"
+      }
+    ],
+    "role": "Interface design",
+    "stack": [],
+    "sections": [
+      {
+        "title": "Web experience",
+        "body": "The presentation includes app-download, partner, delivery-rider signup and contact screens in the yellow Simpery identity."
+      },
+      {
+        "title": "Ordering flow",
+        "body": "Desktop and mobile wireframes connect authentication, product browsing, the cart, payment selection and order confirmation."
+      }
+    ],
+    "links": [],
+    "featured": false,
+    "status": "published",
+    "order": 5
+  },
+  {
+    "id": "metal-and-material",
+    "slug": "metal-and-material",
+    "title": "Marks in material",
+    "domain": "graphic-design",
+    "category": "branding",
+    "description": "Wood grain, silver relief and burnished copper give these marks a physical setting.",
+    "cover": {
+      "src": "/art/metal-and-material-25.webp",
+      "alt": "Shaan script and monogram engraved into a wood grain surface",
+      "width": 1800,
+      "height": 1252,
+      "preview": "/art/metal-and-material-25-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/metal-and-material-25.webp",
+        "alt": "Shaan script and monogram engraved into a wood grain surface",
+        "width": 1800,
+        "height": 1252,
+        "preview": "/art/metal-and-material-25-preview.webp"
+      },
+      {
+        "src": "/art/metal-and-material-05.webp",
+        "alt": "GS Glass Design Works silver monogram on charcoal",
+        "width": 1280,
+        "height": 853,
+        "preview": "/art/metal-and-material-05-preview.webp"
+      },
+      {
+        "src": "/art/metal-and-material-09.webp",
+        "alt": "RD Universal camera and film-reel insignia in silver",
+        "width": 1800,
+        "height": 1200,
+        "preview": "/art/metal-and-material-09-preview.webp"
+      },
+      {
+        "src": "/art/metal-and-material-13.webp",
+        "alt": "Copper sports wordmark with an integrated cricket ball",
+        "width": 1080,
+        "height": 1136,
+        "preview": "/art/metal-and-material-13-preview.webp"
+      },
+      {
+        "src": "/art/metal-and-material-26.webp",
+        "alt": "Angular copper monogram on black",
+        "width": 1800,
+        "height": 1125,
+        "preview": "/art/metal-and-material-26-preview.webp"
+      }
+    ],
+    "role": "Graphic design",
+    "stack": [],
+    "sections": [],
+    "links": [],
+    "featured": false,
+    "status": "published",
+    "order": 6
+  },
+  {
+    "id": "pixelup",
+    "slug": "pixelup",
+    "title": "PixelUp",
+    "domain": "graphic-design",
+    "category": "digital-creatives",
+    "description": "Blue and orange light, a central portrait and stacked headline type form the PixelUp event poster.",
+    "cover": {
+      "src": "/art/pixelup-08.webp",
+      "alt": "PixelUp event poster with a portrait illuminated in blue and orange",
+      "width": 1800,
+      "height": 2044,
+      "preview": "/art/pixelup-08-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/pixelup-08.webp",
+        "alt": "PixelUp event poster with a portrait illuminated in blue and orange",
+        "width": 1800,
+        "height": 2044,
+        "preview": "/art/pixelup-08-preview.webp"
+      }
+    ],
+    "role": "Graphic design",
+    "stack": [],
+    "sections": [],
+    "links": [],
+    "featured": false,
+    "status": "published",
+    "order": 7
+  },
+  {
+    "id": "letterforms",
+    "slug": "letterforms",
+    "title": "Letterforms & monograms",
+    "domain": "graphic-design",
+    "category": "branding",
+    "description": "A selection of script, geometric lettering and monograms, including Team Frills, Sakthi Bridal Studio and TorqueLab.",
+    "cover": {
+      "src": "/art/letterforms-04.webp",
+      "alt": "Team Frills black typographic mark on white",
+      "width": 1800,
+      "height": 1440,
+      "preview": "/art/letterforms-04-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/letterforms-04.webp",
+        "alt": "Team Frills black typographic mark on white",
+        "width": 1800,
+        "height": 1440,
+        "preview": "/art/letterforms-04-preview.webp"
+      },
+      {
+        "src": "/art/letterforms-12.webp",
+        "alt": "Sakthi Bridal Studio pink and blue interlocking initials",
+        "width": 1800,
+        "height": 1151,
+        "preview": "/art/letterforms-12-preview.webp"
+      },
+      {
+        "src": "/art/letterforms-20.webp",
+        "alt": "Mocky circular black and green monogram",
+        "width": 1800,
+        "height": 1783,
+        "preview": "/art/letterforms-20-preview.webp"
+      },
+      {
+        "src": "/art/letterforms-14.webp",
+        "alt": "TorqueLab red geometric wordmark and gear monogram",
+        "width": 1800,
+        "height": 1440,
+        "preview": "/art/letterforms-14-preview.webp"
+      },
+      {
+        "src": "/art/letterforms-10.webp",
+        "alt": "SK Real Estate and Construction circular gold and black monogram",
+        "width": 1800,
+        "height": 1350,
+        "preview": "/art/letterforms-10-preview.webp"
+      },
+      {
+        "src": "/art/letterforms-15.webp",
+        "alt": "Tamil Info Technology green and grey bilingual wordmark",
+        "width": 1800,
+        "height": 1440,
+        "preview": "/art/letterforms-15-preview.webp"
+      },
+      {
+        "src": "/art/letterforms-17.webp",
+        "alt": "Zan China Trading red and gold angular monogram",
+        "width": 1800,
+        "height": 1440,
+        "preview": "/art/letterforms-17-preview.webp"
+      }
+    ],
+    "role": "Graphic design",
+    "stack": [],
+    "sections": [],
+    "links": [],
+    "featured": false,
+    "status": "published",
+    "order": 8
+  },
+  {
+    "id": "food-and-nature",
+    "slug": "food-and-nature",
+    "title": "Food & nature identities",
+    "domain": "graphic-design",
+    "category": "branding",
+    "description": "Food, agriculture and retail marks that use leaves, animals, lettering and illustration to identify each business.",
+    "cover": {
+      "src": "/art/food-and-nature-22.webp",
+      "alt": "Snap Nutri sprouting green leaves over a gold monogram",
+      "width": 1800,
+      "height": 1151,
+      "preview": "/art/food-and-nature-22-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/food-and-nature-22.webp",
+        "alt": "Snap Nutri sprouting green leaves over a gold monogram",
+        "width": 1800,
+        "height": 1151,
+        "preview": "/art/food-and-nature-22-preview.webp"
+      },
+      {
+        "src": "/art/food-and-nature-08.webp",
+        "alt": "Quali Agro Farm green lettering and animal emblem on black",
+        "width": 1800,
+        "height": 1440,
+        "preview": "/art/food-and-nature-08-preview.webp"
+      },
+      {
+        "src": "/art/food-and-nature-01.webp",
+        "alt": "Guppy Souq wordmark with a fish woven through the lettering",
+        "width": 1800,
+        "height": 1151,
+        "preview": "/art/food-and-nature-01-preview.webp"
+      },
+      {
+        "src": "/art/food-and-nature-19.webp",
+        "alt": "Oh My Gujju Kitchen colourful typographic mark",
+        "width": 1024,
+        "height": 1024,
+        "preview": "/art/food-and-nature-19-preview.webp"
+      },
+      {
+        "src": "/art/food-and-nature-24.webp",
+        "alt": "Pure Bliss mark with the line A Gift Gives Happiness",
+        "width": 1800,
+        "height": 1349,
+        "preview": "/art/food-and-nature-24-preview.webp"
+      },
+      {
+        "src": "/art/food-and-nature-27.webp",
+        "alt": "Vathiyar Biryani Tamil lettering and illustrated chef",
+        "width": 1800,
+        "height": 1151,
+        "preview": "/art/food-and-nature-27-preview.webp"
+      }
+    ],
+    "role": "Graphic design",
+    "stack": [],
+    "sections": [],
+    "links": [],
+    "featured": false,
+    "status": "published",
+    "order": 9
+  },
+  {
+    "id": "pictorial-identities",
+    "slug": "pictorial-identities",
+    "title": "Pictorial identities",
+    "domain": "graphic-design",
+    "category": "branding",
+    "description": "Roads, pencils, medical instruments, vehicles and toys become recognisable symbols across this collection.",
+    "cover": {
+      "src": "/art/pictorial-identities-06.webp",
+      "alt": "Lehkanya Getaway script with an infinity-shaped road and ocean waves",
+      "width": 1800,
+      "height": 1800,
+      "preview": "/art/pictorial-identities-06-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/pictorial-identities-06.webp",
+        "alt": "Lehkanya Getaway script with an infinity-shaped road and ocean waves",
+        "width": 1800,
+        "height": 1800,
+        "preview": "/art/pictorial-identities-06-preview.webp"
+      },
+      {
+        "src": "/art/pictorial-identities-02.webp",
+        "alt": "Crazy Ambulance Service emblem in red and blue on textured paper",
+        "width": 1800,
+        "height": 1151,
+        "preview": "/art/pictorial-identities-02-preview.webp"
+      },
+      {
+        "src": "/art/pictorial-identities-07.webp",
+        "alt": "Suji Sketches pencil and paintbrush letterform",
+        "width": 1800,
+        "height": 1151,
+        "preview": "/art/pictorial-identities-07-preview.webp"
+      },
+      {
+        "src": "/art/pictorial-identities-11.webp",
+        "alt": "Sri Lakshmi Medical Equipments orange wordmark and stethoscope",
+        "width": 1012,
+        "height": 673,
+        "preview": "/art/pictorial-identities-11-preview.webp"
+      },
+      {
+        "src": "/art/pictorial-identities-16.webp",
+        "alt": "The Toy Studio blue and orange lettering on a yellow plaque",
+        "width": 1800,
+        "height": 1350,
+        "preview": "/art/pictorial-identities-16-preview.webp"
+      },
+      {
+        "src": "/art/pictorial-identities-18.webp",
+        "alt": "Shiva Abhigna Car Washing Center illustrated car and attendant",
+        "width": 1331,
+        "height": 1058,
+        "preview": "/art/pictorial-identities-18-preview.webp"
+      },
+      {
+        "src": "/art/pictorial-identities-23.webp",
+        "alt": "Coffee Garage orange winged gear and coffee cup",
+        "width": 1800,
+        "height": 1440,
+        "preview": "/art/pictorial-identities-23-preview.webp"
+      }
+    ],
+    "role": "Graphic design",
+    "stack": [],
+    "sections": [],
+    "links": [],
+    "featured": false,
+    "status": "published",
+    "order": 10
+  },
+  {
+    "id": "expo-posters",
+    "slug": "expo-posters",
+    "title": "Expo posters",
+    "domain": "graphic-design",
+    "category": "digital-creatives",
+    "description": "Promotional layouts for INDTEC Expo and Agri and Poultry Tec Expo, each pairing event details with industry imagery.",
+    "cover": {
+      "src": "/art/expo-posters-06.webp",
+      "alt": "INDTEC Expo event flyer with a November date panel",
+      "width": 1545,
+      "height": 2000,
+      "preview": "/art/expo-posters-06-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/expo-posters-06.webp",
+        "alt": "INDTEC Expo event flyer with a November date panel",
+        "width": 1545,
+        "height": 2000,
+        "preview": "/art/expo-posters-06-preview.webp"
+      },
+      {
+        "src": "/art/expo-posters-31.webp",
+        "alt": "Agri and Poultry Tec Expo event poster with a tractor",
+        "width": 1555,
+        "height": 2200,
+        "preview": "/art/expo-posters-31-preview.webp"
+      }
+    ],
+    "role": "Graphic design",
+    "stack": [],
+    "sections": [],
+    "links": [],
+    "featured": false,
+    "status": "published",
+    "order": 11
+  },
+  {
+    "id": "cinema-interface",
+    "slug": "cinema-interface",
+    "title": "Cinema discovery",
+    "domain": "product-design",
+    "category": "interfaces",
+    "description": "A mobile catalogue and film-detail screen use cinematic artwork to move from browsing to a single title.",
+    "cover": {
+      "src": "/art/cinema-interface-01.webp",
+      "alt": "Cinema discovery interface showing a movie catalogue and a Joker detail screen",
+      "width": 981,
+      "height": 1038,
+      "preview": "/art/cinema-interface-01-preview.webp"
+    },
+    "gallery": [
+      {
+        "src": "/art/cinema-interface-01.webp",
+        "alt": "Cinema discovery interface showing a movie catalogue and a Joker detail screen",
+        "width": 981,
+        "height": 1038,
+        "preview": "/art/cinema-interface-01-preview.webp"
+      }
+    ],
+    "role": "Interface design",
+    "stack": [],
+    "sections": [],
+    "links": [],
+    "featured": false,
+    "status": "published",
+    "order": 12
+  }
+]
